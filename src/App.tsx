@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import { CartDrawer, Toasts } from './components/CartDrawer'
+import RouteMeta from './components/RouteMeta'
 import { StoreProvider } from './store/StoreContext'
 import Home from './pages/Home'
 import Catalog from './pages/Catalog'
@@ -37,6 +38,7 @@ export default function App() {
     <BrowserRouter>
       <StoreProvider>
         <ScrollToTop />
+        <RouteMeta />
         <div className="flex min-h-screen flex-col bg-ivory">
           <Navbar />
           <main className="flex-1">
