@@ -212,6 +212,31 @@ export const passports: PassportRecord[] = [
     earnings: 13500,
     cycles: 2,
   },
+  {
+    id: 'RV-IND-4083',
+    name: 'Rehan Plum Tuxedo',
+    designer: 'Maison Kian',
+    image: IMG.indoPlum,
+    originalPrice: 68000,
+    authStatus: 'Verified — atelier confirmation',
+    method: 'Atelier confirmation + label and hardware check',
+    registered: '09 Apr 2026',
+    owner: 'Naveen T. — Bengaluru',
+    conditionReports: [
+      { date: '09 Apr 2026', score: 9.6, note: 'Intake. Unworn condition confirmed.' },
+      { date: '22 Sep 2026', score: 9.4, note: 'Post-rental. Press and lapel check, no defects recorded.' },
+    ],
+    rentals: [
+      { date: 'Jun 2026', event: 'Reception — Taj West End', city: 'Bengaluru' },
+      { date: 'Sep 2026', event: 'Sangeet — ITC Gardenia', city: 'Bengaluru' },
+    ],
+    cleaning: [
+      { date: '14 Jun 2026', type: 'Dry clean — wool-silk', partner: 'Reware Vastra Care, Indiranagar' },
+      { date: '25 Sep 2026', type: 'Dry clean + press', partner: 'Reware Vastra Care, Indiranagar' },
+    ],
+    earnings: 8400,
+    cycles: 2,
+  },
 ]
 
 export const faqs = [
