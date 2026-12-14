@@ -128,7 +128,7 @@ export default function Cleaning() {
                 Doorstep care, <span className="italic text-wine">end to end.</span>
               </h1>
               <p className="mt-3 text-[0.9rem] leading-relaxed text-muted">
-                Schedule a pickup for cleaning, return or intake. Reware Vastra coordinates inspection, professional cleaning,
+                Schedule a pickup for cleaning, return or intake. Rewear Vastra coordinates inspection, professional cleaning,
                 quality check and delivery back to you — or to the next renter.
               </p>
             </div>
@@ -257,7 +257,7 @@ export default function Cleaning() {
         {/* Process + tracking */}
         <div className="space-y-6">
           <div className="border border-charcoal/10 bg-wine p-6 text-ivory sm:p-8">
-            <p className="eyebrow text-gold-light">The Reware Vastra Care cycle</p>
+            <p className="eyebrow text-gold-light">The Rewear Vastra Care cycle</p>
             <h2 className="mt-3 font-display text-2xl">Five stages, one standard.</h2>
             <div className="mt-6">
               <ol className="grid gap-4 sm:grid-cols-5 sm:gap-2">

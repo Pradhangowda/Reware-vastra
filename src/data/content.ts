@@ -73,7 +73,7 @@ export const articles: Article[] = [
       'Automated garment assessment is best understood as triage. From a well-lit photograph, a model can flag visible staining, colour inconsistency, embroidery distortion and surface abrasion. That is genuinely useful: it catches the obvious problems before a garment enters circulation.',
       'Authenticity is different. Establishing that a piece came from a specific atelier requires evidence — provenance documents, invoice history, construction details, hardware and label verification. A photograph alone is not proof, and any platform claiming otherwise is overstating its capability.',
       'The responsible architecture is layered: automated assessment for condition screening, document review for provenance, physical inspection at intake, and a persistent record that travels with the garment.',
-      'Reware Vastra is being built around that layered model. Where a verified integration is not yet live, the interface says so explicitly rather than implying verification that did not happen.',
+      'Rewear Vastra is being built around that layered model. Where a verified integration is not yet live, the interface says so explicitly rather than implying verification that did not happen.',
     ],
   },
   {
@@ -180,9 +180,9 @@ export const passports: PassportRecord[] = [
       { date: 'Nov 2026', event: 'Wedding — Alila Diwa, Goa', city: 'Goa' },
     ],
     cleaning: [
-      { date: '21 Jun 2026', type: 'Dry clean — delicates', partner: 'Reware Vastra Care, Indiranagar' },
-      { date: '24 Sep 2026', type: 'Dry clean + bead repair', partner: 'Reware Vastra Care, Indiranagar' },
-      { date: '29 Nov 2026', type: 'Dry clean — delicates', partner: 'Reware Vastra Care, Indiranagar' },
+      { date: '21 Jun 2026', type: 'Dry clean — delicates', partner: 'Rewear Vastra Care, Indiranagar' },
+      { date: '24 Sep 2026', type: 'Dry clean + bead repair', partner: 'Rewear Vastra Care, Indiranagar' },
+      { date: '29 Nov 2026', type: 'Dry clean — delicates', partner: 'Rewear Vastra Care, Indiranagar' },
     ],
     earnings: 28500,
     cycles: 3,
@@ -206,8 +206,8 @@ export const passports: PassportRecord[] = [
       { date: 'Jul 2026', event: 'Reception — Taj Yeshwantpur', city: 'Bengaluru' },
     ],
     cleaning: [
-      { date: '18 May 2026', type: 'Dry clean — silk', partner: 'Reware Vastra Care, Indiranagar' },
-      { date: '19 Jul 2026', type: 'Press + button repair', partner: 'Reware Vastra Care, Indiranagar' },
+      { date: '18 May 2026', type: 'Dry clean — silk', partner: 'Rewear Vastra Care, Indiranagar' },
+      { date: '19 Jul 2026', type: 'Press + button repair', partner: 'Rewear Vastra Care, Indiranagar' },
     ],
     earnings: 13500,
     cycles: 2,
@@ -231,8 +231,8 @@ export const passports: PassportRecord[] = [
       { date: 'Sep 2026', event: 'Sangeet — ITC Gardenia', city: 'Bengaluru' },
     ],
     cleaning: [
-      { date: '14 Jun 2026', type: 'Dry clean — wool-silk', partner: 'Reware Vastra Care, Indiranagar' },
-      { date: '25 Sep 2026', type: 'Dry clean + press', partner: 'Reware Vastra Care, Indiranagar' },
+      { date: '14 Jun 2026', type: 'Dry clean — wool-silk', partner: 'Rewear Vastra Care, Indiranagar' },
+      { date: '25 Sep 2026', type: 'Dry clean + press', partner: 'Rewear Vastra Care, Indiranagar' },
     ],
     earnings: 8400,
     cycles: 2,
@@ -241,7 +241,7 @@ export const passports: PassportRecord[] = [
 
 export const faqs = [
   {
-    q: 'How does Reware Vastra verify a garment before it is listed?',
+    q: 'How does Rewear Vastra verify a garment before it is listed?',
     a: 'Every listing passes through a documentation check and, where possible, a physical intake inspection at our Bengaluru facility. Condition is graded on a 10-point scale. Garments that pass receive a digital passport ID. Our photo-based assessment is indicative only and is labelled as such in the interface.',
   },
   {
@@ -250,7 +250,7 @@ export const faqs = [
   },
   {
     q: 'Is cleaning included in the rental price?',
-    a: 'Yes. Every rental includes professional dry cleaning at the end of the cycle, coordinated by Reware Vastra Care. You do not need to clean a garment before returning it — simply schedule the pickup from your dashboard.',
+    a: 'Yes. Every rental includes professional dry cleaning at the end of the cycle, coordinated by Rewear Vastra Care. You do not need to clean a garment before returning it — simply schedule the pickup from your dashboard.',
   },
   {
     q: 'Can I try an outfit before an event?',
@@ -261,7 +261,7 @@ export const faqs = [
     a: 'Owners receive their share within 48 hours of the garment passing its return inspection. Earnings, cycles and condition history are visible in the owner dashboard and on each garment\u2019s digital passport.',
   },
   {
-    q: 'Does Reware Vastra actually scan NFC tags today?',
+    q: 'Does Rewear Vastra actually scan NFC tags today?',
     a: 'The NFC passport page in this build is a simulation. Real NFC scanning requires the physical tag, a compatible device and a connected backend. The interface is designed so that the live integration can be added without redesigning the experience.',
   },
 ]

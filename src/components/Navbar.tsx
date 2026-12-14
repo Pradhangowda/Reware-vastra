@@ -106,7 +106,7 @@ export default function Navbar() {
             </button>
             <Link to="/" className="group flex flex-col leading-none">
               <span className="whitespace-nowrap font-display text-[1.05rem] leading-none tracking-[0.05em] text-wine transition-colors group-hover:text-wine-light sm:text-[1.32rem] lg:text-[1.45rem]">
-                REWARE <span className="text-[0.68em] tracking-[0.18em] text-gold">VASTRA</span>
+                REWEAR <span className="text-[0.68em] tracking-[0.18em] text-gold">VASTRA</span>
               </span>
               <span className="mt-1 hidden whitespace-nowrap text-[0.5rem] uppercase tracking-[0.1em] text-muted sm:block">
                 Wear Luxury. Pay Less. Waste Less.
@@ -216,7 +216,7 @@ export default function Navbar() {
         >
           <div className="flex items-center justify-between border-b border-charcoal/10 px-6 py-5">
             <span className="font-display text-xl tracking-[0.06em] text-wine">
-              REWARE <span className="text-[0.72em] tracking-[0.22em] text-gold">VASTRA</span>
+              REWEAR <span className="text-[0.72em] tracking-[0.22em] text-gold">VASTRA</span>
             </span>
             <button
               onClick={() => setMenuOpen(false)}

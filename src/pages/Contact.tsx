@@ -113,7 +113,7 @@ export default function Contact() {
                   Send message
                 </button>
                 <DemoNote className="mt-3">
-                  Demonstration form. Submission is stored locally and nothing is transmitted to Reware Vastra.
+                  Demonstration form. Submission is stored locally and nothing is transmitted to Rewear Vastra.
                 </DemoNote>
               </div>
             </form>
@@ -134,8 +134,8 @@ export default function Contact() {
               </p>
               <p className="flex items-center gap-3">
                 <Mail size={15} className="shrink-0 text-gold" />
-                <a href="mailto:studio@rewarevastra.in" className="transition hover:text-wine">
-                  studio@rewarevastra.in
+                <a href="mailto:studio@rewearvastra.in" className="transition hover:text-wine">
+                  studio@rewearvastra.in
                 </a>
               </p>
               <p className="flex items-center gap-3">

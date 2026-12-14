@@ -39,7 +39,7 @@ const steps = [
   {
     icon: RefreshCw,
     title: 'Return',
-    body: 'Schedule a pickup from your dashboard. Reware Vastra handles inspection, cleaning and safe storage.',
+    body: 'Schedule a pickup from your dashboard. Rewear Vastra handles inspection, cleaning and safe storage.',
   },
 ]
 
@@ -284,7 +284,7 @@ export default function Home() {
         <Reveal>
           <SectionHeading
             align="center"
-            eyebrow="How Reware Vastra Works"
+            eyebrow="How Rewear Vastra Works"
             title={
               <>
                 Four steps between you and <span className="italic text-wine">the outfit</span>
@@ -331,7 +331,7 @@ export default function Home() {
             <div className="flex flex-wrap items-end justify-between gap-8">
               <SectionHeading
                 tone="light"
-                eyebrow="The Reware Vastra Difference"
+                eyebrow="The Rewear Vastra Difference"
                 title={
                   <>
                     Luxury fashion, powered by <span className="italic text-gold-light">technology.</span>
@@ -498,7 +498,7 @@ export default function Home() {
                   Give every outfit <span className="italic text-wine">another occasion.</span>
                 </>
               }
-              intro="Indian luxury clothing is among the most under-used in the world. Reware Vastra keeps it moving — between owners, cities and celebrations."
+              intro="Indian luxury clothing is among the most under-used in the world. Rewear Vastra keeps it moving — between owners, cities and celebrations."
             />
             <ul className="mt-7 space-y-3.5">
               {sustainablePoints.map((p) => (
@@ -557,7 +557,7 @@ export default function Home() {
       <section className="border-t border-charcoal/10 py-16 lg:py-20">
         <div className="wrap">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading eyebrow="Reware Vastra Insights" title="Notes on circular luxury" />
+            <SectionHeading eyebrow="Rewear Vastra Insights" title="Notes on circular luxury" />
             <Link to="/insights" className="flex items-center gap-2 pb-1 text-[0.68rem] uppercase tracking-[0.18em] text-wine">
               All articles <ArrowRight size={13} />
             </Link>
@@ -599,7 +599,7 @@ export default function Home() {
               Your wardrobe has <span className="italic text-gold-light">more potential.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-[0.92rem] leading-relaxed text-ivory/65">
-              Wear it. Rent it. Sell it. However you choose to move it, Reware Vastra makes sure a beautiful garment never
+              Wear it. Rent it. Sell it. However you choose to move it, Rewear Vastra makes sure a beautiful garment never
               sits still.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">

@@ -77,7 +77,7 @@ export default function Technology() {
               <span className="italic text-gold-light">Now you can verify it.</span>
             </h1>
             <p className="mt-6 max-w-lg text-[0.94rem] leading-relaxed text-ivory/70">
-              Reware Vastra pairs every approved garment with a digital passport — a persistent record of identity, condition,
+              Rewear Vastra pairs every approved garment with a digital passport — a persistent record of identity, condition,
               care and custody. It is the difference between renting from a stranger and renting from a documented
               archive.
             </p>
@@ -236,7 +236,7 @@ export default function Technology() {
                 <div className="flex items-center gap-3">
                   <ShieldCheck size={18} className="text-gold" />
                   <div>
-                    <p className="text-[0.6rem] uppercase tracking-[0.2em] text-muted">Reware Vastra Garment Passport</p>
+                    <p className="text-[0.6rem] uppercase tracking-[0.2em] text-muted">Rewear Vastra Garment Passport</p>
                     <p className="font-display text-lg text-charcoal">{passport.id}</p>
                   </div>
                 </div>
@@ -325,7 +325,7 @@ export default function Technology() {
               </div>
 
               <DemoNote className="border-t border-charcoal/10 px-6 py-4">
-                Demonstration passport. Identities, transactions and scores are illustrative sample data. Reware Vastra does
+                Demonstration passport. Identities, transactions and scores are illustrative sample data. Rewear Vastra does
                 not perform live NFC scanning or brand authentication in this build.
               </DemoNote>
             </div>

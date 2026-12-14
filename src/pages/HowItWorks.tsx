@@ -32,7 +32,7 @@ const policies = [
   },
   {
     q: 'Who cleans the garment?',
-    a: 'Reware Vastra Care coordinates cleaning with vetted partners. You never need to clean a rented piece before returning it — schedule the pickup and we handle the rest.',
+    a: 'Rewear Vastra Care coordinates cleaning with vetted partners. You never need to clean a rented piece before returning it — schedule the pickup and we handle the rest.',
   },
 ]
 
@@ -47,7 +47,7 @@ export default function HowItWorks() {
               One platform. Two ways to <span className="italic text-wine">use a wardrobe.</span>
             </h1>
             <p className="mt-5 max-w-lg text-[0.94rem] leading-relaxed text-muted">
-              Reware Vastra keeps couture in motion. Renters get access without the price of ownership. Owners get income from
+              Rewear Vastra keeps couture in motion. Renters get access without the price of ownership. Owners get income from
               pieces that would otherwise sit folded in storage.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">

@@ -7,12 +7,12 @@ const explore = [
   { label: 'Rent an Outfit', to: '/rent' },
   { label: 'Buy Pre-loved', to: '/buy' },
   { label: 'List Your Outfit', to: '/list' },
-  { label: 'Reware Vastra Insights', to: '/insights' },
+  { label: 'Rewear Vastra Insights', to: '/insights' },
   { label: 'Cleaning & Logistics', to: '/cleaning' },
 ]
 
 const company = [
-  { label: 'About Reware Vastra', to: '/about' },
+  { label: 'About Rewear Vastra', to: '/about' },
   { label: 'How It Works', to: '/how-it-works' },
   { label: 'Our Technology', to: '/technology' },
   { label: 'Sustainability', to: '/sustainability' },
@@ -52,7 +52,7 @@ export default function Footer() {
       <div className="wrap grid gap-12 py-16 lg:grid-cols-[1.4fr_repeat(3,1fr)] lg:gap-10 lg:py-20">
         <div>
           <Link to="/" className="font-display text-[1.65rem] tracking-[0.06em] text-ivory">
-            REWARE <span className="text-[0.7em] tracking-[0.22em] text-gold-light">VASTRA</span>
+            REWEAR <span className="text-[0.7em] tracking-[0.22em] text-gold-light">VASTRA</span>
           </Link>
           <p className="mt-3 max-w-xs text-[0.8rem] leading-relaxed text-ivory/60">
             An AI-assisted rental and resale marketplace for Indian luxury ethnic wear. Built in Bengaluru for a
@@ -148,7 +148,7 @@ export default function Footer() {
               <Phone size={14} className="text-gold" /> +91 80 4718 2200
             </p>
             <p className="flex items-center gap-2.5">
-              <Mail size={14} className="text-gold" /> studio@rewarevastra.in
+              <Mail size={14} className="text-gold" /> studio@rewearvastra.in
             </p>
           </div>
         </div>
@@ -156,7 +156,7 @@ export default function Footer() {
 
       <div className="border-t border-ivory/10">
         <div className="wrap flex flex-col gap-3 py-6 text-[0.66rem] uppercase tracking-[0.16em] text-ivory/40 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Reware Vastra Technologies Pvt. Ltd. — Bengaluru, India</p>
+          <p>© 2026 Rewear Vastra Technologies Pvt. Ltd. — Bengaluru, India</p>
           <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <span>Demonstration platform</span>
             <span className="text-gold/60">Sample inventory &amp; testimonials</span>

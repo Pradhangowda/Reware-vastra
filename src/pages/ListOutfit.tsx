@@ -171,7 +171,7 @@ export default function ListOutfit() {
         </h1>
         <p className="mx-auto mt-4 max-w-lg text-[0.9rem] leading-relaxed text-muted">
           Listing <span className="text-charcoal">{submitted.id}</span> has been recorded in this browser. In a live
-          Reware Vastra flow, our team would verify documents, complete a physical intake inspection and issue a garment
+          Rewear Vastra flow, our team would verify documents, complete a physical intake inspection and issue a garment
           passport before the piece goes live.
         </p>
         <div className="mx-auto mt-8 max-w-md border border-charcoal/10 bg-ivory-deep/40 p-6 text-left">
@@ -235,7 +235,7 @@ export default function ListOutfit() {
                 List your outfit. <span className="italic text-wine">Earn from the archive.</span>
               </h1>
               <p className="mt-3 text-[0.9rem] leading-relaxed text-muted">
-                Upload a few photographs, set your terms, and let Reware Vastra handle verification, logistics, cleaning and
+                Upload a few photographs, set your terms, and let Rewear Vastra handle verification, logistics, cleaning and
                 payments. You keep control of price and availability.
               </p>
             </div>
@@ -513,7 +513,7 @@ export default function ListOutfit() {
           {step === 2 && (
             <div>
               <h2 className="font-display text-2xl text-charcoal">Availability, pricing & documents</h2>
-              <p className="mt-1.5 text-[0.84rem] text-muted">Choose how the piece can move through Reware Vastra.</p>
+              <p className="mt-1.5 text-[0.84rem] text-muted">Choose how the piece can move through Rewear Vastra.</p>
 
               <div className="mt-6">
                 <p className="label">Listing type</p>
@@ -685,7 +685,7 @@ export default function ListOutfit() {
                 <input type="checkbox" defaultChecked className="mt-1 h-3.5 w-3.5 accent-[#4a1220]" />
                 <span>
                   I confirm these details are accurate and understand that a manual intake inspection would be
-                  required before the piece is published on a live Reware Vastra marketplace.
+                  required before the piece is published on a live Rewear Vastra marketplace.
                 </span>
               </label>
 

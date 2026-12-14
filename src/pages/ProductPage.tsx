@@ -331,7 +331,7 @@ export default function ProductPage() {
           <div className="mt-7 grid grid-cols-2 gap-3">
             {[
               { icon: Truck, title: 'Doorstep delivery', body: 'Bengaluru, 1 day before' },
-              { icon: Wind, title: 'Cleaning included', body: 'Reware Vastra Care partners' },
+              { icon: Wind, title: 'Cleaning included', body: 'Rewear Vastra Care partners' },
               { icon: ShieldCheck, title: 'Deposit protected', body: `${inr(product.deposit)} refundable` },
               { icon: MapPin, title: 'Owner verified', body: product.listedBy },
             ].map((f) => (
@@ -410,7 +410,7 @@ export default function ProductPage() {
                   </p>
                   <p className="mt-2">
                     Ownership and provenance records accompany this garment. Condition is checked at intake by the
-                    Reware Vastra team before every rental cycle.
+                    Rewear Vastra team before every rental cycle.
                   </p>
                   <DemoNote className="mt-3">
                     Demonstration record. Automated photo assessment is indicative; final verification may require a

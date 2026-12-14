@@ -14,7 +14,7 @@ const policies: Record<string, PolicyDoc> = {
     title: 'Rental Policy',
     updated: 'December 2026',
     intro:
-      'These terms describe how Reware Vastra rentals work in the Bengaluru pilot. This build is a demonstration, so nothing on this page forms a binding contract.',
+      'These terms describe how Rewear Vastra rentals work in the Bengaluru pilot. This build is a demonstration, so nothing on this page forms a binding contract.',
     sections: [
       {
         heading: 'Rental cycle',
@@ -52,7 +52,7 @@ const policies: Record<string, PolicyDoc> = {
     title: 'Return Policy',
     updated: 'December 2026',
     intro:
-      'How returns, refunds and deposit releases are handled for rentals and pre-loved purchases on Reware Vastra.',
+      'How returns, refunds and deposit releases are handled for rentals and pre-loved purchases on Rewear Vastra.',
     sections: [
       {
         heading: 'Rental returns',
@@ -80,7 +80,7 @@ const policies: Record<string, PolicyDoc> = {
     title: 'Privacy Policy',
     updated: 'December 2026',
     intro:
-      'Reware Vastra collects the minimum information needed to operate a rental and resale marketplace. This demonstration build stores data only in your browser.',
+      'Rewear Vastra collects the minimum information needed to operate a rental and resale marketplace. This demonstration build stores data only in your browser.',
     sections: [
       {
         heading: 'What this demo stores',
@@ -108,7 +108,7 @@ const policies: Record<string, PolicyDoc> = {
     title: 'Terms & Conditions',
     updated: 'December 2026',
     intro:
-      'Reware Vastra is presented here as a demonstration build of a luxury ethnic wear rental and resale marketplace. These terms clarify what is and is not real.',
+      'Rewear Vastra is presented here as a demonstration build of a luxury ethnic wear rental and resale marketplace. These terms clarify what is and is not real.',
     sections: [
       {
         heading: 'Demonstration status',
@@ -128,12 +128,12 @@ const policies: Record<string, PolicyDoc> = {
       {
         heading: 'Intellectual property',
         body:
-          'The Reware Vastra name, visual system and editorial content in this build are presented for demonstration purposes. Sample imagery is generated for this project and does not depict real product inventory.',
+          'The Rewear Vastra name, visual system and editorial content in this build are presented for demonstration purposes. Sample imagery is generated for this project and does not depict real product inventory.',
       },
       {
         heading: 'Contact',
         body:
-          'Questions about these terms can be sent to studio@rewarevastra.in. Responses are handled by the founding team during the Bengaluru pilot.',
+          'Questions about these terms can be sent to studio@rewearvastra.in. Responses are handled by the founding team during the Bengaluru pilot.',
       },
     ],
   },

@@ -58,7 +58,7 @@ export default function Login() {
   }
 
   const useDemo = () => {
-    setForm({ ...form, email: 'ananya.rao@example.com', password: 'rewarevastra2026' })
+    setForm({ ...form, email: 'ananya.rao@example.com', password: 'rewearvastra2026' })
     setErrors({})
   }
 
@@ -88,7 +88,7 @@ export default function Login() {
       <div className="flex items-center justify-center bg-ivory px-5 py-14 sm:px-10">
         <div className="w-full max-w-md">
           <Link to="/" className="font-display text-[1.5rem] tracking-[0.06em] text-wine">
-            REWARE <span className="text-[0.72em] tracking-[0.22em] text-gold">VASTRA</span>
+            REWEAR <span className="text-[0.72em] tracking-[0.22em] text-gold">VASTRA</span>
           </Link>
           <h1 className="mt-6 font-display text-[2.1rem] leading-tight text-charcoal">
             {tab === 'login' ? (
@@ -248,7 +248,7 @@ export default function Login() {
       <Modal open={termsOpen} onClose={() => setTermsOpen(false)} title="Terms of use — demo">
         <p className="text-[0.85rem] leading-relaxed text-muted">
           This is a demonstration platform. Accounts, listings, rentals and payments are simulated and stored locally
-          in your browser. Reware Vastra (as built here) does not process payments, authenticate garments or perform NFC
+          in your browser. Rewear Vastra (as built here) does not process payments, authenticate garments or perform NFC
           scans.
         </p>
         <button onClick={() => setTermsOpen(false)} className="btn btn-primary mt-6 w-full">

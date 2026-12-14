@@ -16,7 +16,7 @@ export default function Insights() {
     <div>
       <section className="border-b border-charcoal/10 bg-ivory-deep/50">
         <div className="wrap py-12 lg:py-16">
-          <p className="eyebrow">Reware Vastra Insights</p>
+          <p className="eyebrow">Rewear Vastra Insights</p>
           <div className="mt-3 flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-2xl">
               <h1 className="font-display text-[2.5rem] leading-[1.06] text-charcoal sm:text-[3.3rem]">
@@ -24,7 +24,7 @@ export default function Insights() {
               </h1>
               <p className="mt-3 text-[0.9rem] leading-relaxed text-muted">
                 Editorial on the circular economy, sustainable Indian wedding fashion, marketplace economics and AI in
-                authentication — written by the Reware Vastra team.
+                authentication — written by the Rewear Vastra team.
               </p>
             </div>
             <p className="text-[0.62rem] uppercase tracking-[0.16em] text-muted">Updated · December 2026</p>
@@ -99,7 +99,7 @@ export default function Insights() {
         <div className="wrap flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
           <div>
             <p className="eyebrow text-gold-light">Follow the build</p>
-            <h2 className="mt-2 font-display text-2xl sm:text-3xl">Reware Vastra on LinkedIn</h2>
+            <h2 className="mt-2 font-display text-2xl sm:text-3xl">Rewear Vastra on LinkedIn</h2>
             <p className="mt-2 max-w-lg text-[0.84rem] text-ivory/60">
               Founder notes, verification design decisions and Bengaluru pilot updates.
             </p>
@@ -110,7 +110,7 @@ export default function Insights() {
             rel="noreferrer"
             className="btn btn-light"
           >
-            Follow Reware Vastra <ArrowUpRight size={13} />
+            Follow Rewear Vastra <ArrowUpRight size={13} />
           </a>
         </div>
       </section>

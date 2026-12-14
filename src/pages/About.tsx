@@ -45,12 +45,12 @@ export default function About() {
     <div>
       <section className="wrap grid items-center gap-10 py-14 lg:grid-cols-2 lg:gap-16 lg:py-20">
         <div>
-          <p className="eyebrow">About Reware Vastra</p>
+          <p className="eyebrow">About Rewear Vastra</p>
           <h1 className="mt-4 font-display text-[2.6rem] leading-[1.05] text-charcoal sm:text-[3.5rem]">
             Built in Bengaluru, for a wardrobe that <span className="italic text-wine">keeps working.</span>
           </h1>
           <p className="mt-5 max-w-lg text-[0.94rem] leading-relaxed text-muted">
-            Reware Vastra began with a familiar observation: the most expensive clothes in India are also the least worn. A
+            Rewear Vastra began with a familiar observation: the most expensive clothes in India are also the least worn. A
             wedding wardrobe might hold several lakhs of rupees in couture, worn for a handful of evenings across a
             decade.
           </p>
@@ -96,7 +96,7 @@ export default function About() {
               and delivery.
             </p>
             <p>
-              Reware Vastra is designed around those three gaps. Verification makes the garment trustworthy. Logistics makes
+              Rewear Vastra is designed around those three gaps. Verification makes the garment trustworthy. Logistics makes
               it convenient. Cleaning and storage make it repeatable. The digital passport ties all of it to a single
               record that travels with the piece.
             </p>
@@ -161,7 +161,7 @@ export default function About() {
           <div className="mt-6 space-y-2 text-[0.85rem] text-muted">
             <p>12th Main, Indiranagar, Bengaluru 560038</p>
             <p>Monday – Saturday · 10:00 – 19:00</p>
-            <p>studio@rewarevastra.in · +91 80 4718 2200</p>
+            <p>studio@rewearvastra.in · +91 80 4718 2200</p>
           </div>
           <Link to="/contact" className="btn btn-outline mt-6">
             Plan a visit
@@ -172,7 +172,7 @@ export default function About() {
           <p className="mt-4 font-display text-[1.6rem] leading-snug text-charcoal">
             “We are not trying to sell more clothes. We are trying to make the clothes that exist work harder.”
           </p>
-          <p className="mt-4 text-[0.62rem] uppercase tracking-[0.16em] text-muted">Reware Vastra founding note</p>
+          <p className="mt-4 text-[0.62rem] uppercase tracking-[0.16em] text-muted">Rewear Vastra founding note</p>
           <div className="mt-6 flex items-center justify-between border-t border-charcoal/10 pt-4">
             <p className="text-[0.72rem] text-muted">Read our position on circular fashion</p>
             <Link to="/insights" className="flex items-center gap-1 text-[0.62rem] uppercase tracking-[0.12em] text-wine">

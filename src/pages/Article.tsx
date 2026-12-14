@@ -28,7 +28,7 @@ export default function Article() {
           to="/insights"
           className="inline-flex items-center gap-2 text-[0.64rem] uppercase tracking-[0.14em] text-muted transition hover:text-wine"
         >
-          <ArrowLeft size={12} /> Reware Vastra Insights
+          <ArrowLeft size={12} /> Rewear Vastra Insights
         </Link>
       </div>
 
@@ -39,7 +39,7 @@ export default function Article() {
         </h1>
         <p className="mt-4 text-[1rem] leading-relaxed text-muted">{article.excerpt}</p>
         <div className="mt-6 flex flex-wrap items-center gap-4 border-y border-charcoal/10 py-4 text-[0.62rem] uppercase tracking-[0.16em] text-muted">
-          <span>Reware Vastra Editorial</span>
+          <span>Rewear Vastra Editorial</span>
           <span className="h-3 w-px bg-charcoal/20" />
           <span>{article.date}</span>
           <span className="h-3 w-px bg-charcoal/20" />
@@ -67,7 +67,7 @@ export default function Article() {
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-charcoal/10 pt-6">
           <p className="text-[0.72rem] text-muted">
-            Written by the Reware Vastra editorial team · Bengaluru. Figures referenced in Reware Vastra editorial are illustrative
+            Written by the Rewear Vastra editorial team · Bengaluru. Figures referenced in Rewear Vastra editorial are illustrative
             and not research findings.
           </p>
           <Link to="/rent" className="btn btn-outline !py-2.5">

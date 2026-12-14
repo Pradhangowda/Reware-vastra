@@ -19,14 +19,14 @@ const revenue = [
   { icon: Wallet, title: 'Rental commissions', body: 'A percentage of each rental transaction, charged to the owner side of the marketplace.' },
   { icon: Layers, title: 'Resale commissions', body: 'A percentage of each completed pre-loved sale, including verification and condition reporting.' },
   { icon: BadgeCheck, title: 'Premium memberships', body: 'Early access to new arrivals, priority dates and waived deposits for frequent renters.' },
-  { icon: Sparkles, title: 'Cleaning service margins', body: 'Managed cleaning and care packages coordinated through Reware Vastra Care partners.' },
+  { icon: Sparkles, title: 'Cleaning service margins', body: 'Managed cleaning and care packages coordinated through Rewear Vastra Care partners.' },
   { icon: Handshake, title: 'Designer collaborations', body: 'Archive rental capsules with ateliers, structured as revenue-share partnerships.' },
 ]
 
 const modelSteps = [
   ['Owner', 'Lists a garment with documentation and pricing preferences.'],
   ['Verification', 'Intake inspection, condition baseline and passport issuance.'],
-  ['Demand', 'Renter books dates; delivery and cleaning coordinated by Reware Vastra.'],
+  ['Demand', 'Renter books dates; delivery and cleaning coordinated by Rewear Vastra.'],
   ['Revenue', 'Owner payout after inspection; platform commission retained.'],
   ['Exit', 'Garment sells at end of rental life, recovering residual value.'],
 ]
@@ -81,7 +81,7 @@ export default function Investors() {
             Building the future of <span className="italic text-gold-light">circular luxury fashion.</span>
           </h1>
           <p className="mt-6 max-w-2xl text-[0.96rem] leading-relaxed text-ivory/70">
-            Reware Vastra is a technology-enabled marketplace for Indian luxury ethnic wear — making couture rentable,
+            Rewear Vastra is a technology-enabled marketplace for Indian luxury ethnic wear — making couture rentable,
             resellable and verifiable. Launch market: Bengaluru.
           </p>
           <div className="mt-10 grid max-w-2xl grid-cols-2 gap-x-8 gap-y-6 border-t border-ivory/15 pt-8 sm:grid-cols-4">
@@ -319,7 +319,7 @@ export default function Investors() {
                   Designers, retailers, investors — <span className="italic text-wine">start a conversation.</span>
                 </>
               }
-              intro="Tell us what you are working on and how you would like to engage with Reware Vastra in Bengaluru."
+              intro="Tell us what you are working on and how you would like to engage with Rewear Vastra in Bengaluru."
             />
             <div className="mt-7 space-y-3 text-[0.83rem] text-muted">
               <p className="flex items-center gap-2.5">
@@ -333,7 +333,7 @@ export default function Investors() {
               </p>
             </div>
             <DemoNote className="mt-6">
-              Demonstration form. Submissions are stored in your browser and nothing is sent to Reware Vastra.
+              Demonstration form. Submissions are stored in your browser and nothing is sent to Rewear Vastra.
             </DemoNote>
           </div>
 
@@ -391,7 +391,7 @@ export default function Investors() {
                       value={form.message}
                       onChange={(e) => set('message', e.target.value)}
                       className={`field ${errors.message ? 'field-error' : ''}`}
-                      placeholder="What would you like to explore with Reware Vastra?"
+                      placeholder="What would you like to explore with Rewear Vastra?"
                     />
                   </Field>
                 </div>

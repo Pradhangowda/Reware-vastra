@@ -27,7 +27,7 @@ const principles = [
 
 const loop = [
   { step: 'Own', body: 'An owner lists an under-used couture piece with documentation.' },
-  { step: 'Wear', body: 'A renter wears it for the occasion, then returns it through Reware Vastra Care.' },
+  { step: 'Wear', body: 'A renter wears it for the occasion, then returns it through Rewear Vastra Care.' },
   { step: 'Restore', body: 'Inspected, professionally cleaned and re-recorded on its passport.' },
   { step: 'Rehome', body: 'It returns to the edit — or is sold to a new owner when demand shifts.' },
 ]
@@ -52,7 +52,7 @@ export default function Sustainability() {
             </h1>
             <p className="mt-5 max-w-lg text-[0.94rem] leading-relaxed text-muted">
               Indian luxury fashion is extraordinary and under-used. A bridal lehenga that takes weeks of karigar
-              labour can be worn for a single evening and then sit untouched for a decade. Reware Vastra exists to change the
+              labour can be worn for a single evening and then sit untouched for a decade. Rewear Vastra exists to change the
               second half of that story.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -72,7 +72,7 @@ export default function Sustainability() {
             />
             <div className="absolute -bottom-6 left-6 max-w-[17rem] bg-wine p-5 text-ivory">
               <p className="font-display text-xl leading-snug text-gold-light">“Worn once” is not a lifecycle.</p>
-              <p className="mt-2 text-[0.66rem] uppercase tracking-[0.12em] text-ivory/50">Reware Vastra position, 2026</p>
+              <p className="mt-2 text-[0.66rem] uppercase tracking-[0.12em] text-ivory/50">Rewear Vastra position, 2026</p>
             </div>
           </div>
         </div>
@@ -138,7 +138,7 @@ export default function Sustainability() {
                   A measurement framework, <span className="italic text-wine">not a claim.</span>
                 </>
               }
-              intro="We are pre-launch, so we publish the framework rather than invented statistics. These are the metrics Reware Vastra intends to report once live operations begin."
+              intro="We are pre-launch, so we publish the framework rather than invented statistics. These are the metrics Rewear Vastra intends to report once live operations begin."
             />
             <ul className="mt-6 space-y-3">
               {measures.map((m) => (

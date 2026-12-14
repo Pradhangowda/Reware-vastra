@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { inr, products } from '../data/catalog'
 import { articles } from '../data/content'
 
-const BRAND = 'Reware Vastra'
+const BRAND = 'Rewear Vastra'
 
 interface PageMeta {
   title: string
@@ -12,7 +12,7 @@ interface PageMeta {
 
 const staticPages: Record<string, PageMeta> = {
   '/': {
-    title: 'Reware Vastra — Wear Luxury. Pay Less. Waste Less.',
+    title: 'Rewear Vastra — Wear Luxury. Pay Less. Waste Less.',
     description:
       "India's AI-assisted rental and resale marketplace for luxury ethnic wear. Rent bridal lehengas, sarees and sherwanis in Bengaluru, or buy pre-loved pieces with verified condition records.",
   },
@@ -29,12 +29,12 @@ const staticPages: Record<string, PageMeta> = {
   '/list': {
     title: `List Your Outfit and Earn | ${BRAND}`,
     description:
-      'List an under-used lehenga, saree or sherwani. Set your own rental and resale price, and let Reware Vastra handle verification, logistics and cleaning.',
+      'List an under-used lehenga, saree or sherwani. Set your own rental and resale price, and let Rewear Vastra handle verification, logistics and cleaning.',
   },
   '/how-it-works': {
     title: `How Renting and Reselling Works | ${BRAND}`,
     description:
-      'Four steps from wardrobe to occasion: discover, book, wear and return. See how Reware Vastra handles verification, delivery and cleaning.',
+      'Four steps from wardrobe to occasion: discover, book, wear and return. See how Rewear Vastra handles verification, delivery and cleaning.',
   },
   '/technology': {
     title: `NFC Digital Passports and Verification | ${BRAND}`,
@@ -44,7 +44,7 @@ const staticPages: Record<string, PageMeta> = {
   '/technology/condition': {
     title: `AI Garment Condition Assessment | ${BRAND}`,
     description:
-      'How Reware Vastra structures a condition report: fabric, colour fading, stains, embroidery integrity, damage and an overall score. Demo report.',
+      'How Rewear Vastra structures a condition report: fabric, colour fading, stains, embroidery integrity, damage and an overall score. Demo report.',
   },
   '/sustainability': {
     title: `Circular Luxury Fashion in India | ${BRAND}`,
@@ -54,22 +54,22 @@ const staticPages: Record<string, PageMeta> = {
   '/about': {
     title: `About — Built in Bengaluru | ${BRAND}`,
     description:
-      'Reware Vastra is a Bengaluru marketplace making luxury ethnic wear rentable, resellable and verifiable. Our story, team and founding note.',
+      'Rewear Vastra is a Bengaluru marketplace making luxury ethnic wear rentable, resellable and verifiable. Our story, team and founding note.',
   },
   '/investors': {
     title: `Investors and Partners | ${BRAND}`,
     description:
-      'The problem, the model and the revenue streams behind Reware Vastra — a technology-enabled marketplace for circular luxury ethnic fashion. Bengaluru first.',
+      'The problem, the model and the revenue streams behind Rewear Vastra — a technology-enabled marketplace for circular luxury ethnic fashion. Bengaluru first.',
   },
   '/insights': {
-    title: `Reware Vastra Insights — Notes on Circular Luxury`,
+    title: `Rewear Vastra Insights — Notes on Circular Luxury`,
     description:
       'Editorial on the circular economy, sustainable Indian wedding fashion, marketplace economics and AI in authentication.',
   },
   '/contact': {
     title: `Contact the Studio | ${BRAND}`,
     description:
-      'Questions about a rental, a listing or a partnership? Talk to the Reware Vastra team in Indiranagar, Bengaluru.',
+      'Questions about a rental, a listing or a partnership? Talk to the Rewear Vastra team in Indiranagar, Bengaluru.',
   },
   '/cleaning': {
     title: `Cleaning, Pickup and Delivery | ${BRAND}`,
@@ -121,7 +121,7 @@ function metaFor(pathname: string): PageMeta {
   if (section === 'policies' && slug && policyTitles[slug]) {
     return {
       title: `${policyTitles[slug]} | ${BRAND}`,
-      description: `${policyTitles[slug]} for the Reware Vastra rental and resale marketplace. Demonstration document.`,
+      description: `${policyTitles[slug]} for the Rewear Vastra rental and resale marketplace. Demonstration document.`,
     }
   }
 

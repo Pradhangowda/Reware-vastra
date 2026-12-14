@@ -152,7 +152,7 @@ export const products: Product[] = [
     fabric: 'Chanderi silk with organza dupatta',
     work: 'Pearl and polki-inspired beadwork',
     description:
-      'An ivory and champagne lehenga for the modern bride — softly gathered Chanderi silk, a hand-beaded bodice and a sheer organza dupatta. Restored and re-embroidered by the Reware Vastra atelier after its first season.',
+      'An ivory and champagne lehenga for the modern bride — softly gathered Chanderi silk, a hand-beaded bodice and a sheer organza dupatta. Restored and re-embroidered by the Rewear Vastra atelier after its first season.',
     popularity: 92,
     rating: 4.8,
     reviews: 19,
